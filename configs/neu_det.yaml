@@ -1,0 +1,7 @@
+# NEU-DET (Song et al., 2013 / detection annotations via community YOLO conversion)
+# See data/licenses/NEU-DET_LICENSE.txt — academic/non-commercial use only.
+path: C:/Users/User/Desktop/클로드 코드 모음/metal-defect-inspector/data/neu_det
+train: images/train
+val: images/val
+nc: 6
+names: ['crazing', 'inclusion', 'patches', 'pitted_surface', 'rolled-in_scale', 'scratches']

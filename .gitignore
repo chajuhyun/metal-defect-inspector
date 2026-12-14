@@ -1,0 +1,9 @@
+outputs/
+data/raw/
+data/neu_det/
+data/gc10_det/
+*.pt
+*.onnx
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,13 @@
+# GC10-DET sample (7-class repackaging via gg123654/GC10-NET mirror, orig. Lv et al. 2020)
+# Used ONLY for the synthetic_to_real_gap / cross-domain check against NEU-DET.
+# See data/licenses/GC10-DET_LICENSE.txt.
+#
+# NOTE: this is a ~104-image stratified sample (~15/class), not the full 2,001-image
+# dataset -- the full repo (~800MB) could not be reliably pulled over this network
+# (repeated mid-transfer disconnects). Treat any metric computed from this sample as
+# illustrative, not a statistically robust benchmark.
+path: C:/Users/User/Desktop/클로드 코드 모음/metal-defect-inspector/data/gc10_det_sample
+train: images
+val: images
+nc: 7
+names: ['crescent_gap', 'oil_spot', 'punching', 'silk_spot', 'waist_fold', 'water_spot', 'weld_line']
